@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
-  "version": "main-56",
-  "commit": "41bdf281f10aeadd3d06a6c4c86c5e9d0265a2d6",
+  "version": "main-61",
+  "commit": "e1da36003695570d498e51cc516b7036b24adbca",
   "channel": "main",
   "targets": [
     "x86_64-pc-windows-msvc"
@@ -13,7 +13,7 @@
       "arch": "x86_64",
       "abi": "msvc",
       "requirements": "Windows 10 or newer",
-      "sha256": "a98c813ffb4017f9a983b673803da5774023115e4ebc8c2103f5a55425aa6bae"
+      "sha256": "a8629ac7804b9edef34c75b2ce919c95dbbcce67b3afbc9f049b1f0bf11f4881"
     }
   },
   "archives": {
@@ -23,7 +23,7 @@
       "arch": "x86_64",
       "abi": "msvc",
       "requirements": "Windows 10 or newer",
-      "sha256": "cbe80e3c7cea20dc9bd83ccfdcb7828035c8e9b29a01d34d2dda78a8da30467d"
+      "sha256": "622841300160b6f2f230a9d60bb909afb65a7b20d48afb0663ae4ac2dede0bbc"
     }
   }
 }
